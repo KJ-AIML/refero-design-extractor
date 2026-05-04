@@ -1,0 +1,34 @@
+{
+  "name": "refero-design-extractor",
+  "version": "1.0.0",
+  "description": "Extract Refero Styles pages into project-ready design.md files. Works as a Claude skill and standalone CLI.",
+  "main": "cli.js",
+  "bin": {
+    "refero-design-extractor": "./cli.js"
+  },
+  "scripts": {
+    "test": "node cli.js --help"
+  },
+  "keywords": [
+    "refero",
+    "design-system",
+    "design-tokens",
+    "claude-skill",
+    "ai-agent",
+    "markdown",
+    "extractor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_USERNAME/refero-design-extractor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/refero-design-extractor/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/refero-design-extractor#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

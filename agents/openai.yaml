@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refero Design Extractor"
+  short_description: "Extract Refero style pages into design.md"
+  default_prompt: "Use $refero-design-extractor to extract a Refero style URL into a project-ready design.md."
